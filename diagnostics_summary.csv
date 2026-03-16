@@ -1,0 +1,9 @@
+Metric,Value,Unit
+RMSE_T,1.7994,C
+RMSE_sigma,0.2946,C
+M (MC paths),10000,paths
+phi,0.793021,
+kappa,0.231906,1/day
+sigma_eps,1.806280,C
+AIC,13218.11,
+BIC,13230.30,
